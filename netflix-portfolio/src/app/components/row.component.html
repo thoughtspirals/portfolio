@@ -1,0 +1,29 @@
+<div class="container-fluid py-4">
+  <h2 class="text-white mb-4 ms-3">My Projects</h2>
+
+  <div
+    class="scroll-wrapper"
+    #scrollContainer
+    (mousedown)="onDragStart($event)"
+    (mousemove)="onDragging($event)"
+    (mouseup)="onDragEnd()"
+    (mouseleave)="onDragEnd()"
+  >
+    <div
+      class="scroll-item"
+      *ngFor="let project of projects; let i = index"
+      (click)="goToProject(project.id)"
+    >
+      <div class="card bg-dark text-white border-0 shadow-sm">
+        <div
+          class="placeholder-box d-flex justify-content-center align-items-center"
+        >
+          <span>✖</span>
+        </div>
+        <div class="card-body p-2">
+          <h5 class="card-title mb-1">{{ project.title }}</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

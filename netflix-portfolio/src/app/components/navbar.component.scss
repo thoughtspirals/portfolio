@@ -1,0 +1,62 @@
+:host {
+  nav {
+    transition: background-color 0.3s ease;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.navbar-brand {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 2rem;
+  color: #e50914 !important;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-right: 2rem;
+}
+
+.navbar {
+  background-color: #000 !important;
+  padding: 0.8rem 1.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.nav-link {
+  color: #ffffffcc !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-right: 1rem;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #fff !important;
+}
+
+.nav-link::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #e50914;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-toggler {
+  border-color: #e50914;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(229,9,20, 0.7)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3E%3C/svg%3E");
+}

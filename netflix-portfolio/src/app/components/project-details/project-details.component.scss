@@ -1,0 +1,42 @@
+.project-details {
+  background: linear-gradient(to bottom, #000000, #0d0d0d);
+  min-height: 100vh;
+
+  .bg-dark {
+    background-color: #1c1c1c !important;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.1);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    color: #e50914;
+  }
+
+  section {
+    margin-bottom: 1.5rem;
+
+    h5,
+    h6 {
+      color: #888;
+      font-weight: 600;
+    }
+
+    p,
+    li {
+      color: #e0e0e0;
+      font-size: 1rem;
+    }
+  }
+
+  .btn-danger {
+    background-color: #e50914;
+    border: none;
+    font-weight: 500;
+
+    &:hover {
+      background-color: #b81d24;
+    }
+  }
+}

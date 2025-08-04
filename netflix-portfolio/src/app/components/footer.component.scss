@@ -1,0 +1,51 @@
+.footer {
+  font-family: "Montserrat", sans-serif;
+  background-color: #000;
+  color: #ccc;
+  padding: 3rem 5rem;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer a:hover {
+  color: #e50914;
+}
+
+.footer h3 {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer li {
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 0;
+}
+
+.footer .text-danger {
+  color: #e50914 !important;
+}
+
+.footer .fs-4 i {
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.footer .fs-4 i:hover {
+  color: #e50914;
+}
